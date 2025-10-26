@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Delicious Bites Restaurant</title>
+
+  <!-- Bootstrap 3.3.7 -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+
+  <style>
+    /* ======== GENERAL STYLES ======== */
+    body {
+      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      background-color: #fff8f0;
+      color: #333;
+    }
+
+    h2, h3 {
+      margin-top: 30px;
+      margin-bottom: 20px;
+    }
+
+    /* ======== NAVBAR ======== */
+    .navbar {
+      background-color: #ff7043;
+      border: none;
+      border-radius: 0;
+      margin-bottom: 0;
+    }
+
+    .navbar-brand {
+      color: white !important;
+      font-weight: bold;
+      font-size: 22px;
+    }
+
+    .navbar-toggle .icon-bar {
+      background-color: white;
+    }
+
+    #collapsable-nav {
+      background-color: #ffe0b2;
+    }
+
+    #collapsable-nav a {
+      color: #333;
+      font-weight: bold;
+    }
+
+    #collapsable-nav a:hover {
+      background-color: #ff7043;
+      color: white;
+    }
+
+    /* ======== HERO SECTION ======== */
+    .hero {
+      background-image: url('https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=1200&q=60');
+      background-size: cover;
+      background-position: center;
+      height: 400px;
+      color: white;
+      text-align: center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      background-color: rgba(0,0,0,0.5);
+      padding: 20px 40px;
+      border-radius: 10px;
+    }
+
+    /* ======== MENU SECTIONS ======== */
+    .menu-section {
+      padding: 40px 20px;
+    }
+
+    .menu-section h3 {
+      text-align: center;
+      color: #d84315;
+      margin-bottom: 30px;
+    }
+
+    .menu-item {
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+      padding: 20px;
+      margin-bottom: 30px;
+      transition: transform 0.2s ease-in-out;
+    }
+
+    .menu-item:hover {
+      transform: scale(1.05);
+    }
+
+    .menu-item img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    /* ======== CONTACT ======== */
+    .contact {
+      background-color: #ffe0b2;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .contact p {
+      font-size: 18px;
+    }
+
+    /* ======== FOOTER ======== */
+    footer {
+      background-color: #d84315;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+    /* ======== BACK TO TOP ======== */
+    .back-top {
+      display: block;
+      margin-top: 20px;
+      text-align: center;
+    }
+
+    .back-top a {
+      color: #ff7043;
+      font-weight: bold;
+    }
+
+    .back-top a:hover {
+      color: #d84315;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ======== NAVBAR ======== -->
+  <nav class="navbar navbar-default">
+    <div class="container-fluid">
+      <div class="navbar-header">
+        <button type="button" class="navbar-toggle collapsed visible-xs" data-toggle="collapse" data-target="#collapsable-nav">
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+        </button>
+        <a class="navbar-brand" href="#">Delicious Bites</a>
+      </div>
+
+      <div id="collapsable-nav" class="collapse navbar-collapse">
+        <ul class="nav navbar-nav navbar-right visible-xs text-center">
+          <li><a href="#chicken">Chicken</a></li>
+          <li><a href="#beef">Beef</a></li>
+          <li><a href="#sushi">Sushi</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ======== HERO SECTION ======== -->
+  <div class="hero">
+    <h1>Welcome to Delicious Bites</h1>
+  </div>
+
+  <!-- ======== MENU HEADING ======== -->
+  <div class="container text-center">
+    <h2>Our Menu</h2>
+  </div>
+
+  <!-- ======== CHICKEN SECTION ======== -->
+  <div id="chicken" class="menu-section container-fluid">
+    <h3>Chicken Dishes</h3>
+    <div class="row">
+      <div class="col-sm-6 col-md-4">
+        <div class="menu-item">
+          <img src="https://images.unsplash.com/photo-1625943927287-865d7d52e0b4?auto=format&fit=crop&w=400&q=60" alt="Grilled Chicken">
+          <h4>Grilled Chicken</h4>
+          <p>Juicy grilled chicken served with salad and garlic sauce.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4">
+        <div class="menu-item">
+          <img src="https://images.unsplash.com/photo-1625943912921-9e3df6c0f6b3?auto=format&fit=crop&w=400&q=60" alt="Chicken Curry">
+          <h4>Chicken Curry</h4>
+          <p>Spicy Indian-style curry with tender chicken pieces.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4">
+        <div class="menu-item">
+          <img src="https://images.unsplash.com/photo-1601050690597-4c03993f1ab6?auto=format&fit=crop&w=400&q=60" alt="Fried Chicken">
+          <h4>Crispy Fried Chicken</h4>
+          <p>Golden fried chicken served with fries and coleslaw.</p>
+        </div>
+      </div>
+    </div>
+    <div class="back-top"><a href="#top">Back to Top</a></div>
+  </div>
+
+  <!-- ======== BEEF SECTION ======== -->
+  <div id="beef" class="menu-section container-fluid" style="background-color:#fff3e0;">
+    <h3>Beef Dishes</h3>
+    <div class="row">
+      <div class="col-sm-6 col-md-4">
+        <div class="menu-item">
+          <img src="https://images.unsplash.com/photo-1588167056549-466fdb6f6f05?auto=format&fit=crop&w=400&q=60" alt="Beef Steak">
+          <h4>Beef Steak</h4>
+          <p>Grilled steak cooked to perfection with creamy mushroom sauce.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4">
+        <div class="menu-item">
+          <img src="https://images.unsplash.com/photo-1606755962773-0a26f9e6b8a0?auto=format&fit=crop&w=400&q=60" alt="Beef Burger">
+          <h4>Beef Burger</h4>
+          <p>Double-layer beef patty burger with melted cheese and fries.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4">
+        <div class="menu-item">
+          <img src="https://images.unsplash.com/photo-1603052875491-8e7e4d35632b?auto=format&fit=crop&w=400&q=60" alt="Beef Kebab">
+          <h4>Beef Kebab</h4>
+          <p>Skewered beef kebabs with herbs and grilled vegetables.</p>
+        </div>
+      </div>
+    </div>
+    <div class="back-top"><a href="#top">Back to Top</a></div>
+  </div>
+
+  <!-- ======== SUSHI SECTION ======== -->
+  <div id="sushi" class="menu-section container-fluid">
+    <h3>Sushi Dishes</h3>
+    <div class="row">
+      <div class="col-sm-6 col-md-4">
+        <div class="menu-item">
+          <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?auto=format&fit=crop&w=400&q=60" alt="Salmon Roll">
+          <h4>Salmon Roll</h4>
+          <p>Fresh salmon roll with avocado and sesame seeds.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4">
+        <div class="menu-item">
+          <img src="https://images.unsplash.com/photo-1579888236776-26a8c1e8246f?auto=format&fit=crop&w=400&q=60" alt="Nigiri Sushi">
+          <h4>Nigiri Sushi</h4>
+          <p>Traditional nigiri sushi served with soy sauce and wasabi.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-4">
+        <div class="menu-item">
+          <img src="https://images.unsplash.com/photo-1562967916-eb82221dfb36?auto=format&fit=crop&w=400&q=60" alt="California Roll">
+          <h4>California Roll</h4>
+          <p>Classic California roll made with crab, cucumber, and avocado.</p>
+        </div>
+      </div>
+    </div>
+    <div class="back-top"><a href="#top">Back to Top</a></div>
+  </div>
+
+  <!-- ======== CONTACT SECTION ======== -->
+  <div id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p><strong>📍 Address:</strong> 123 Main Street, Downtown City</p>
+    <p><strong>📞 Phone:</strong> +1 (555) 123-4567</p>
+    <p><strong>⏰ Hours:</strong> Mon–Sun 11:00 AM – 11:00 PM</p>
+  </div>
+
+  <!-- ======== FOOTER ======== -->
+  <footer>
+    <p>© 2025 Delicious Bites Restaurant | Built with ❤️ using Bootstrap</p>
+  </footer>
+
+  <!-- ======== BOOTSTRAP JS ======== -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+</body>
+</html>
